@@ -1,4 +1,4 @@
-.PHONY: setup test lint format
+.PHONY: setup test lint format db-up db-down
 
 setup:
 	uv sync --frozen
@@ -15,3 +15,9 @@ lint:
 format:
 	uv run ruff format .
 	uv run ruff check --fix .
+
+db-up:
+	docker compose up -d
+
+db-down:
+	docker compose down
