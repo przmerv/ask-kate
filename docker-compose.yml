@@ -1,7 +1,7 @@
 services: 
   db:
     image: pgvector/pgvector:pg17
-    container_name: k8s-support-rag-db
+    container_name: ask-kate-db
     environment:
       POSTGRES_USER: ${POSTGRES_USER}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}

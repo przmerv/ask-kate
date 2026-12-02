@@ -7,7 +7,7 @@ from typing import Any
 
 import yaml
 
-from k8s_support_rag.models import Document
+from ask_kate.models import Document
 
 BASE_URL = "https://kubernetes.io/docs/"
 GLOSSARY_TOOLTIP = re.compile(r'\{\{<\s*glossary_tooltip\b[^>]*?\btext="([^"]*)"[^>]*?>\}\}')

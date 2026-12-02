@@ -1,6 +1,6 @@
 import pytest
 
-from k8s_support_rag.core import normalize
+from ask_kate.core import normalize
 
 
 def test_range() -> None:
