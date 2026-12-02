@@ -11,6 +11,7 @@ dist/
 wheels/
 *.egg-info
 .vscode/
+*.ipynb
 
 # Virtual environments
 .venv

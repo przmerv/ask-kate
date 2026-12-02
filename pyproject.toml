@@ -22,9 +22,12 @@ dev = [
     "pre-commit>=4.6.2",
     "pytest>=9.1.1",
     "ruff>=0.16.8",
+    "types-pyyaml>=6.0.12.20261122",
 ]
 
 [tool.ruff]
+extend-exclude = ["*.ipynb"]
+force-exclude = true
 line-length = 100
 
 [tool.ruff.lint]
